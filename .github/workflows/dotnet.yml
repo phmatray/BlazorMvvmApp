@@ -16,9 +16,5 @@ jobs:
         uses: actions/setup-dotnet@v5
         with:
           dotnet-version: '11.x'
-      - name: Restore dependencies
-        run: dotnet restore
-      - name: Build
-        run: dotnet build --no-restore --configuration Release
-      - name: Test
-        run: dotnet test --no-build --verbosity normal
+      - name: Build and test (Isotope, build.cs)
+        run: dotnet run build.cs -- test

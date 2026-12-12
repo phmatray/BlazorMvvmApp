@@ -1,0 +1,10 @@
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageVersion Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+    <!-- Used by build.cs: under central package management its version lives here, not in #:package. -->
+    <PackageVersion Include="Isotope.DotNet" Version="0.3.0" />
+  </ItemGroup>
+</Project>
